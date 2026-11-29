@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 200" width="936" height="200" role="img" aria-label="Highlights: NIST FRVT rank 125 of 190, drone detector mAP 94.8 percent, plate detection precision and recall 98.8 percent, about 20 second multi-agent pipeline.">
+  <defs><linearGradient id="sheen0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".12"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient><linearGradient id="sheen1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".12"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient><linearGradient id="sheen2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6" stop-opacity=".12"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient><linearGradient id="sheen3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity=".12"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></linearGradient></defs>
+  <style>.cap{font:500 12.5px ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#9aa4b2}</style>
+  
+  <g>
+    <rect x="0" y="0" width="222" height="200" rx="16" fill="#0d1117" stroke="#22d3ee" stroke-opacity=".35"/>
+    <rect x="0" y="0" width="222" height="200" rx="16" fill="url(#sheen0)"/>
+    <circle cx="62" cy="82" r="44" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="7"/>
+    <circle cx="62" cy="82" r="44" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 10" opacity=".9"><animateTransform attributeName="transform" type="rotate" from="0 62 82" to="360 62 82" dur="14s" repeatCount="indefinite"/></circle>
+    <text x="62" y="92" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="17" fill="#fff">125/190<tspan font-size="12" fill="#22d3ee"></tspan>
+      <animate attributeName="opacity" from="0" to="1" dur=".8s" begin="0.0s" fill="freeze"/></text>
+    <text class="cap" x="18" y="160">NIST FRVT global rank</text><text class="cap" x="18" y="177">(face recognition, internship)</text>
+  </g>
+  <g>
+    <rect x="238" y="0" width="222" height="200" rx="16" fill="#0d1117" stroke="#a78bfa" stroke-opacity=".35"/>
+    <rect x="238" y="0" width="222" height="200" rx="16" fill="url(#sheen1)"/>
+    <circle cx="300" cy="82" r="44" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="7"/>
+    <circle cx="300" cy="82" r="44" fill="none" stroke="#a78bfa" stroke-width="7" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="276.5" transform="rotate(-90 300 82)"><animate attributeName="stroke-dashoffset" from="276.5" to="14.4" dur="1.6s" begin="0.25s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></circle>
+    <text x="300" y="92" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="21" fill="#fff">94.8<tspan font-size="12" fill="#a78bfa">%</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur=".8s" begin="0.25s" fill="freeze"/></text>
+    <text class="cap" x="256" y="160">Drone detector mAP@0.5</text><text class="cap" x="256" y="177">(YOLOv8n, 272-image val set)</text>
+  </g>
+  <g>
+    <rect x="476" y="0" width="222" height="200" rx="16" fill="#0d1117" stroke="#f472b6" stroke-opacity=".35"/>
+    <rect x="476" y="0" width="222" height="200" rx="16" fill="url(#sheen2)"/>
+    <circle cx="538" cy="82" r="44" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="7"/>
+    <circle cx="538" cy="82" r="44" fill="none" stroke="#f472b6" stroke-width="7" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="276.5" transform="rotate(-90 538 82)"><animate attributeName="stroke-dashoffset" from="276.5" to="3.3" dur="1.6s" begin="0.5s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></circle>
+    <text x="538" y="92" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="21" fill="#fff">98.8<tspan font-size="12" fill="#f472b6">%</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur=".8s" begin="0.5s" fill="freeze"/></text>
+    <text class="cap" x="494" y="160">Plate detection precision</text><text class="cap" x="494" y="177">&amp; recall (IoU 0.5)</text>
+  </g>
+  <g>
+    <rect x="714" y="0" width="222" height="200" rx="16" fill="#0d1117" stroke="#34d399" stroke-opacity=".35"/>
+    <rect x="714" y="0" width="222" height="200" rx="16" fill="url(#sheen3)"/>
+    <circle cx="776" cy="82" r="44" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="7"/>
+    <circle cx="776" cy="82" r="44" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 10" opacity=".9"><animateTransform attributeName="transform" type="rotate" from="0 776 82" to="360 776 82" dur="14s" repeatCount="indefinite"/></circle>
+    <text x="776" y="92" text-anchor="middle" font-family="ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="21" fill="#fff">~20<tspan font-size="12" fill="#34d399">s</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur=".8s" begin="0.75s" fill="freeze"/></text>
+    <text class="cap" x="732" y="160">Multi-agent pipeline:</text><text class="cap" x="732" y="177">topic to cited article</text>
+  </g>
+</svg>

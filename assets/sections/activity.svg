@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 64" width="1000" height="64" role="img" aria-label="GitHub activity">
+  <defs>
+    <linearGradient id="u" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>
+    .k{font:500 13px ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace;fill:#22d3ee;letter-spacing:2px}
+    .t{font:800 30px ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3;letter-spacing:-.5px}
+  </style>
+  <text class="k" x="4" y="20">05 / ACTIVITY</text>
+  <text class="t" x="2" y="52">GitHub activity</text>
+  <rect x="2" y="60" width="0" height="3" rx="1.5" fill="url(#u)">
+    <animate attributeName="width" values="0;996;996;0" keyTimes="0;.35;.85;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+</svg>
