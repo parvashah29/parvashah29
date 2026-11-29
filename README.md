@@ -34,6 +34,7 @@ I'm a grad student who builds AI that **ships**, not just experiments that live 
 - 👁️ **Computer vision**: built a Linux face-recognition system for AI-powered CCTV that earned **NIST FRVT certification (ranked 125 / 190 globally)**, and fine-tuned YOLOv8 detectors for drones and licence plates.
 - 🤖 **GenAI & agents**: multi-agent research pipelines, local-first RAG advisors and explainable document analysis, with a bias toward systems that run privately on your own machine.
 - 📊 **Applied ML & data apps**: from churn prediction and recommenders to interactive dashboards and full-stack tools people can actually use.
+- ⚖️ **Legal AI**: currently a **Legal Innovation & AI Intern at Porter Hedges LLP**, evaluating frontier legal-AI tools (Harvey, Lexis+ AI, CoCounsel), validating their outputs and training attorneys to use them.
 - 🎓 **Now**: M.S. in Engineering Data Science at the **University of Houston** (2025–27), looking for **internships, research roles and full-time positions** in Data Science, ML and AI Engineering.
 
 <br/>
@@ -141,6 +142,8 @@ I'm a grad student who builds AI that **ships**, not just experiments that live 
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant"/>
 <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
 <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
 <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" alt="MATLAB"/>
 
@@ -155,7 +158,8 @@ I'm a grad student who builds AI that **ships**, not just experiments that live 
 | Area | What I use it for |
 |---|---|
 | **Computer Vision** | Detection (YOLOv8), face recognition (RetinaFace + AdaFace), facial landmarks (MediaPipe), OCR (EasyOCR / Tesseract), OpenCV pipelines |
-| **GenAI / LLMs** | Multi-agent orchestration, RAG (Qdrant, ChromaDB, sentence-transformer embeddings), local models via Ollama, Gemini API with grounding |
+| **GenAI / LLMs** | Multi-agent orchestration, RAG (Qdrant, ChromaDB, sentence-transformer embeddings), LangChain, local models via Ollama, Gemini API with grounding, evaluating legal-AI tools |
+| **Model optimization** | TFLite / ONNX conversion, quantization, pruning for edge deployment |
 | **Machine Learning** | scikit-learn, XGBoost, recommender systems, feature engineering, EDA, evaluation |
 | **Backend & Full-stack** | Flask, FastAPI, REST APIs, WebSockets, SQLite / PostgreSQL / MySQL, React + TypeScript + Tailwind |
 | **Data & Viz** | Pandas, NumPy, Plotly, Power BI, Streamlit dashboards |
@@ -174,15 +178,22 @@ I'm a grad student who builds AI that **ships**, not just experiments that live 
 <summary><b>💼 Experience</b></summary>
 <br/>
 
-**AI / ML Intern · Adiance Technologies Pvt. Ltd.** &nbsp; <sub>Jan 2025 – Jun 2025 · Ahmedabad, India</sub>
-- Developed a Linux-based face recognition system for AI-powered CCTV, achieving **NIST FRVT certification** and a global ranking of **125 / 190**.
-- Integrated **RetinaFace + AdaFace**, improving accuracy by **15%** and reaching **20+ FPS** on live streams.
-- Worked cross-functionally to cut system latency by **25%**, enabling production deployment.
+**Legal Innovation & AI Intern · Porter Hedges LLP** &nbsp; <sub>Jun 2026 – Present · Houston, TX</sub> &nbsp; ![current](https://img.shields.io/badge/-current-34d399?style=flat-square)
+- Evaluating frontier AI platforms and agents (**Harvey, Lexis+ AI, Casetext/CoCounsel**), validating AI-generated outputs for accuracy, reliability and workflow fit across practice groups, and documenting findings to inform firmwide AI adoption decisions.
+- Researching the retrieval and reasoning capabilities of LLM-based tools for legal research and drafting, and assessing limitations and responsible-AI concerns (accuracy, bias, data handling) in structured comparisons and recommendations.
+- Designing and delivering AI tool training sessions, quick-reference guides and onboarding for attorneys, and acting as liaison between Knowledge Resources / IT and attorneys.
+
+**AI / ML Engineering Intern · Adiance Technologies Pvt. Ltd.** &nbsp; <sub>Jan 2025 – Jun 2025 · Ahmedabad, India</sub>
+- Built a Linux-based real-time face recognition system for AI-powered CCTV with **RetinaFace + AdaFace**, improving recognition accuracy by **15%** and sustaining **20+ FPS** on live streams.
+- Benchmarked and tuned face-verification models on the **NIST FRVT** evaluation suite, achieving a global ranking of **125 / 190** and confirming production-readiness.
+- Profiled and optimized the inference pipeline with cross-functional teams, cutting end-to-end latency by **25%**.
+- Applied model compression (TFLite / ONNX conversion, quantization, pruning) to shrink model size by **60%** while retaining **95%+** of baseline accuracy for edge deployment.
+- Scaled the system to serve **20+ enterprise clients** at **99.5% uptime** and **20+ RPS**, and presented evaluation methodology and edge-case failure analysis to leadership to inform the go/no-go decision.
 
 **Data Science Intern · Unified Mentor Private Limited** &nbsp; <sub>Jun 2024 – Jul 2024 · Gurugram, India</sub>
-- Ran EDA on **FIFA World Cup data (1930–2022)** with Python and Pandas to surface performance trends.
-- Built an interactive **Power BI dashboard** for win rates, goal differentials and player KPIs.
-- Automated preprocessing workflows, improving data-prep efficiency by **35%**.
+- Ran EDA on **50K+ records** of FIFA World Cup data (1930–2022) with Python and Pandas to uncover performance trends and correlations.
+- Built an interactive **Power BI dashboard** (win rates, goal differentials, player metrics) used by **100+ stakeholders**.
+- Automated preprocessing and cleaning workflows, improving data-prep efficiency by **35%**.
 
 </details>
 
@@ -190,19 +201,24 @@ I'm a grad student who builds AI that **ships**, not just experiments that live 
 <summary><b>🎓 Education</b></summary>
 <br/>
 
-**M.S., Engineering Data Science** · University of Houston, Houston TX &nbsp; <sub>2025 – 2027 (current)</sub>
-**B.E., Computer Science (AI-ML specialization)** · Adani Institute, GTU, Gujarat, India &nbsp; <sub>2021 – 2025</sub>
+**M.S., Engineering Data Science** · University of Houston, Houston TX &nbsp; <sub>Aug 2025 – May 2027</sub>
+<br/><sub>Machine Learning · Deep Learning · Data Science · Probability & Statistics · Big Data Systems · Cloud Computing · NLP · Statistical Modeling</sub>
+
+**B.E., Computer Science (AI/ML specialization)** · Adani Institute of Infrastructure & Engineering (GTU), Gujarat, India &nbsp; <sub>Aug 2021 – May 2025</sub>
+<br/><sub>Deep Learning · Artificial Intelligence · Predictive Analytics · Linear Algebra · DBMS · Data Structures & Algorithms</sub>
 
 </details>
 
 <details>
-<summary><b>📜 Certifications</b></summary>
+<summary><b>📜 Certifications & achievements</b></summary>
 <br/>
 
-- **AWS**: Introduction to Generative AI
-- **Oracle**: Cloud Infrastructure AI Foundations Associate
-- **Oracle**: Data Platforms Foundations Associate
-- **Google**: Data Foundations Certificate
+- **Microsoft**: Certified Azure AI Apps and Agents Developer Associate
+- **Databricks**: Generative AI Engineer Associate
+- **AWS**: Generative AI
+- **Oracle**: Cloud Infrastructure AI Foundations · Data Platforms Foundations
+- **Google**: Data Foundations
+- **NIST FRVT** global ranking **125 / 190**
 
 </details>
 

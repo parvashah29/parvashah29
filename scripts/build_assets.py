@@ -123,7 +123,7 @@ def terminal() -> str:
         (True, "ls ~/projects | wc -l"),
         (False, "16   # CV, LLM agents, RAG, ML, full-stack"),
         (True, "cat now.md"),
-        (False, "building local-first AI. shipping CV systems. open to work."),
+        (False, "legal ai intern @ porter hedges. building local-first AI. open to work."),
     ]
     y0, lh = 96, 26
     start = 0.6
